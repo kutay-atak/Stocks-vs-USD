@@ -1,1 +1,0 @@
-# Stocks-vs-USD
